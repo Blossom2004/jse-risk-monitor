@@ -1,0 +1,212 @@
+[
+ {
+  "file": "11_E3_anonymous_access_409_PublicAccessNotPermitted.jpg",
+  "category": "Security",
+  "caption": "E3 \u00b7 an anonymous request to the source container is refused with HTTP 409"
+ },
+ {
+  "file": "16_E4_policy_deny_public_storage.jpg",
+  "category": "Security",
+  "caption": "E4 \u00b7 Azure Policy refuses a storage account with public access"
+ },
+ {
+  "file": "23_E6_policy_deny_untagged_alert_rule.jpg",
+  "category": "Security",
+  "caption": "E6 \u00b7 a resource without the project tag is refused by policy"
+ },
+ {
+  "file": "10_E1_authorized_upload_entra.jpg",
+  "category": "Security",
+  "caption": "E1 \u00b7 upload with a personal Entra ID account succeeds"
+ },
+ {
+  "file": "12_E5_least_privilege_portal_no_access.jpg",
+  "category": "Security",
+  "caption": "E5 \u00b7 a data role alone does not open the storage account"
+ },
+ {
+  "file": "04_storage_configuration_secure.jpg",
+  "category": "Azure",
+  "caption": "Storage account: TLS 1.2, HTTPS only, key access disabled, no anonymous access"
+ },
+ {
+  "file": "05_containers_private.jpg",
+  "category": "Azure",
+  "caption": "Containers are private"
+ },
+ {
+  "file": "06_key_vault_rbac_summary.jpg",
+  "category": "Azure",
+  "caption": "Key Vault uses the RBAC permission model"
+ },
+ {
+  "file": "03_resource_group_created.jpg",
+  "category": "Azure",
+  "caption": "Resource group rg-afrisk-school-dev in North Europe"
+ },
+ {
+  "file": "15_azure_policy_5_assignments.jpg",
+  "category": "Governance",
+  "caption": "The five project policy assignments G1\u2013G5"
+ },
+ {
+  "file": "52_policy_compliance_assignments.jpg",
+  "category": "Governance",
+  "caption": "Project policies 100 % compliant"
+ },
+ {
+  "file": "17_log_analytics_deployed.jpg",
+  "category": "Monitoring",
+  "caption": "Log Analytics workspace deployed"
+ },
+ {
+  "file": "18_log_analytics_daily_cap.jpg",
+  "category": "Monitoring",
+  "caption": "Log Analytics daily ingestion cap of 0.1 GB"
+ },
+ {
+  "file": "38_log_analytics_blob_audit.jpg",
+  "category": "Monitoring",
+  "caption": "Blob audit in KQL: every access with its caller and status"
+ },
+ {
+  "file": "39_log_analytics_keyvault_audit.jpg",
+  "category": "Monitoring",
+  "caption": "Key Vault audit in KQL: every secret operation with its caller"
+ },
+ {
+  "file": "24_alert_rule_admin_operations_enabled.jpg",
+  "category": "Monitoring",
+  "caption": "Alert rule on administrative operations"
+ },
+ {
+  "file": "09_budget_alert_conditions.jpg",
+  "category": "Cost",
+  "caption": "Budget alert conditions at 50, 80 and 100 %"
+ },
+ {
+  "file": "50_cost_analysis_dec2026.jpg",
+  "category": "Cost",
+  "caption": "Cost analysis of the project resource group, December 2026"
+ },
+ {
+  "file": "25_export_template_iac.jpg",
+  "category": "Deployment",
+  "caption": "Infrastructure exported as a template"
+ },
+ {
+  "file": "14_source_files_snapshot_jse_63a8ed985a5a978a.jpg",
+  "category": "Data",
+  "caption": "Source files in the snapshot folder jse_63a8ed985a5a978a"
+ },
+ {
+  "file": "75_pipeline_pl_afrisk_batch_copy_then_notebook.jpg",
+  "category": "Data",
+  "caption": "Pipeline pl_afrisk_batch: copy to bronze, then the preparation notebook"
+ },
+ {
+  "file": "40_gold_daily_metrics_preview.jpg",
+  "category": "Data",
+  "caption": "gold_daily_metrics preview"
+ },
+ {
+  "file": "42_dims_created.jpg",
+  "category": "Data",
+  "caption": "dim_date (2,505 rows) and dim_instrument (1 row)"
+ },
+ {
+  "file": "45_lakehouse_all_tables.jpg",
+  "category": "Data",
+  "caption": "Lakehouse with silver, gold and dimension tables"
+ },
+ {
+  "file": "34_fabric_4model_comparison_table.jpg",
+  "category": "Machine learning",
+  "caption": "Four-model comparison in the training notebook"
+ },
+ {
+  "file": "63_mlflow_parent_run_metrics.jpg",
+  "category": "Machine learning",
+  "caption": "MLflow parent run: 16 metrics and 20 parameters"
+ },
+ {
+  "file": "64_mlflow_run_tree.jpg",
+  "category": "Machine learning",
+  "caption": "MLflow run tree: one parent and four child runs"
+ },
+ {
+  "file": "65_registered_model_fsr_har_variance_v1.jpg",
+  "category": "Machine learning",
+  "caption": "Registered model fsr_har_variance, version 1"
+ },
+ {
+  "file": "44_score_publish_succeeded.jpg",
+  "category": "Machine learning",
+  "caption": "Scoring published 1,693 predictions and 16 evaluation rows"
+ },
+ {
+  "file": "71_workspace_with_p3_streaming_items.jpg",
+  "category": "Real time",
+  "caption": "Fabric workspace with the streaming items"
+ },
+ {
+  "file": "72_eventhouse_system_overview_80_rows.jpg",
+  "category": "Real time",
+  "caption": "Eventhouse eh_afrisk_market: 80 rows ingested"
+ },
+ {
+  "file": "73_kql_db_market_marketevents.jpg",
+  "category": "Real time",
+  "caption": "KQL database db_market and table MarketEvents"
+ },
+ {
+  "file": "74_kql_events_per_minute_result.jpg",
+  "category": "Real time",
+  "caption": "KQL result: 22, 38 and 20 events per minute, 80 in total"
+ },
+ {
+  "file": "76_rt_market_monitoring_stream_interrupted.jpg",
+  "category": "Real time",
+  "caption": "Real-Time dashboard: the stream is reported interrupted after the producer stops"
+ },
+ {
+  "file": "46_semantic_model_table_selection.jpg",
+  "category": "Dashboard",
+  "caption": "Direct Lake semantic model: table selection"
+ },
+ {
+  "file": "58_semantic_model_relationships.jpg",
+  "category": "Dashboard",
+  "caption": "Star schema relationships"
+ },
+ {
+  "file": "59_semantic_model_measures.jpg",
+  "category": "Dashboard",
+  "caption": "DAX measures and the date table"
+ },
+ {
+  "file": "66_report_reading_view.jpg",
+  "category": "Dashboard",
+  "caption": "Power BI report rpt_afrisk_school"
+ },
+ {
+  "file": "30_capacity_limit_430.jpg",
+  "category": "Incidents",
+  "caption": "Shared trial capacity throttled (HTTP 430)"
+ },
+ {
+  "file": "47_semantic_model_capacity_throttled.jpg",
+  "category": "Incidents",
+  "caption": "Semantic model creation throttled on the shared trial"
+ },
+ {
+  "file": "54_fabric_lakehouse_401_access_lost.jpg",
+  "category": "Incidents",
+  "caption": "10 Dec 2026: the original workspace returns HTTP 401"
+ },
+ {
+  "file": "56_rebuild_complete_new_workspace.jpg",
+  "category": "Incidents",
+  "caption": "13 Dec 2026: the whole chain rebuilt from code, 9 tables"
+ }
+]

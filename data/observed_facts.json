@@ -1,0 +1,20 @@
+{
+  "_note": "Facts observed in Microsoft Fabric and Azure on the dates given; each one has a screenshot in assets/evidence.",
+  "stream_date": "2026-12-20",
+  "stream_minutes": [{"minute_utc": "14:25", "events": 22, "avg_close": 6024.68}, {"minute_utc": "14:26", "events": 38, "avg_close": 5329.42}, {"minute_utc": "14:31", "events": 20, "avg_close": 6040.5}],
+  "stream_last_event_utc": "2026-12-20 14:31:59",
+  "kql_queries_run": 62,
+  "stream_health_threshold_s": 60,
+  "policies_total": 5,
+  "policies_compliant": 5,
+  "project_cost_usd": 0.0,
+  "budget_usd_month": 10,
+  "registered_model": "fsr_har_variance",
+  "registered_version": 1,
+  "workspace_lost": "2026-12-10",
+  "workspace_rebuilt": "2026-12-13",
+  "rebuild_tables": 9,
+  "mlflow_child_runs": 4,
+  "mlflow_metrics": 16,
+  "mlflow_params": 20
+}

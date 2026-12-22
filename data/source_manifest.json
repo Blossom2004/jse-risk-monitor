@@ -1,0 +1,47 @@
+{
+  "package_date": "2026-11-29",
+  "source": "original/JSE.xlsx",
+  "source_sha256": "63a8ed985a5a978a79e44225a957aa8e2ce3375108bf9ac7e49651c89ae8b57d",
+  "source_bytes": 12183654,
+  "source_snapshot_id": "jse_63a8ed985a5a978a",
+  "sheet": "TOP 40",
+  "ticker_cell": "BO4",
+  "ticker": "FSR SJ Equity",
+  "date_column": "A",
+  "fields": {
+    "close": "BO",
+    "open": "BP",
+    "high": "BQ",
+    "low": "BR",
+    "volume": "BS"
+  },
+  "source_formula": [
+    "_xll.BDH(BO$4,BO$6:BS$6,$B1,$B2,\"Dir=V\",\"Dts=H\")"
+  ],
+  "complete_rows": 6711,
+  "complete_start": "2000-01-04",
+  "complete_end": "2026-11-10",
+  "project_rows": 1715,
+  "project_start": "2020-01-02",
+  "project_end": "2026-11-10",
+  "source_issues": 2,
+  "comparison_common_dates": 1551,
+  "different_old_closes": 697,
+  "max_relative_difference": 0.020883054892601432,
+  "currency": "UNVERIFIED",
+  "price_unit": "UNVERIFIED_VENDOR_UNIT",
+  "adjustment_convention": "UNVERIFIED",
+  "calendar_status": "observed dates only; official verification pending",
+  "data_use_status": "confirm permitted internal team and cloud use",
+  "transformations": [
+    "Read saved numeric values without executing Bloomberg formulas",
+    "Sort ascending by provided date",
+    "Keep raw price and volume scale unchanged",
+    "Write a missing open as empty and retain its original error in anomalies_source.csv",
+    "Flag OHLC issue without changing prices",
+    "Select 2020-01-02 through 2026-11-10 for default project CSV",
+    "Derive replay input from same selected historical observations"
+  ],
+  "excluded_block": "MARKET AND EQUITY DATA / FRSCGFB SJ Equity contains no usable numeric prices",
+  "examples": "30 illustrative historical-bar JSON events with fixed example emission times; not a live capture"
+}

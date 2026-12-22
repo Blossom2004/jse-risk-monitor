@@ -1,0 +1,52 @@
+[server]
+enableStaticServing = true
+headless = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[theme]
+base = "light"
+primaryColor = "#8A6110"
+backgroundColor = "#F6F4EE"
+secondaryBackgroundColor = "#ECE8DD"
+textColor = "#14213D"
+font = "Public Sans, sans-serif"
+headingFont = "EB Garamond, serif"
+baseRadius = "12px"
+borderColor = "#D9D2C2"
+showWidgetBorder = true
+
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-400-normal.woff2"
+weight = 400
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-600-normal.woff2"
+weight = 600
+[[theme.fontFaces]]
+family = "Public Sans"
+url = "app/static/fonts/public-sans-latin-700-normal.woff2"
+weight = 700
+[[theme.fontFaces]]
+family = "EB Garamond"
+url = "app/static/fonts/eb-garamond-latin-400-normal.woff2"
+weight = 400
+[[theme.fontFaces]]
+family = "EB Garamond"
+url = "app/static/fonts/eb-garamond-latin-600-normal.woff2"
+weight = 600
+[[theme.fontFaces]]
+family = "EB Garamond"
+url = "app/static/fonts/eb-garamond-latin-700-normal.woff2"
+weight = 700
+[[theme.fontFaces]]
+family = "EB Garamond"
+url = "app/static/fonts/eb-garamond-latin-400-italic.woff2"
+weight = 400
+style = "italic"
